@@ -1,0 +1,22 @@
+<!doctype html><!-- © 2026 Rut Production. All rights reserved. สงวนลิขสิทธิ์ --><html lang=th><head><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name=theme-color content="#070913"><title>Muay Thai Legends</title>
+<meta name=description content="เกมมวยไทยสามมิติ ปั้นเด็กริมน้ำให้เป็นแชมป์ประเทศ เล่นฟรีบนมือถือ">
+<meta property="og:type" content="website"><meta property="og:url" content="https://muaythai-legends.web.app/"><meta property="og:title" content="Muay Thai Legends"><meta property="og:description" content="เกมมวยไทยสามมิติ ปั้นเด็กริมน้ำให้เป็นแชมป์ประเทศ เล่นฟรีบนมือถือ"><meta property="og:image" content="https://muaythai-legends.web.app/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel=manifest href=manifest.webmanifest><link rel=apple-touch-icon href=icon-180.png><link rel=icon type=image/png href=icon-192.png>
+<style>html{background:#070913;height:100%}body{margin:0;height:100%;display:grid;place-content:center;justify-items:center;gap:14px;color:#fff4dc;font:600 16px/1.5 "Noto Sans Thai",Thonburi,system-ui,sans-serif;text-align:center}img{width:104px;height:104px;border-radius:24px}h1{font-size:22px;margin:0}h1 b{color:#ffd68a}#b{width:220px;height:8px;border-radius:4px;background:#232a3d;overflow:hidden}#b i{display:block;height:100%;width:0;background:#e0344b}#s{margin:0;color:#c9cbd6}button{font:inherit;color:#2a1500;background:#ffd68a;border:0;border-radius:12px;padding:12px 26px}[hidden]{display:none}</style></head>
+<body><img src=icon-192.png alt=""><h1>MUAY THAI <b>LEGENDS</b></h1><div id=b><i></i></div><p id=s>กำลังโหลดเกม</p><button id=r hidden>ลองใหม่</button>
+<script>
+(()=>{
+ const GAME='https://adirut2532-alt.github.io/muay-thai-legends/',SIZE=13.4e6,$=i=>document.getElementById(i),bar=$('b').firstChild
+ const go=async()=>{
+  $('r').hidden=true;$('s').textContent='กำลังโหลดเกม'
+  try{
+   const q=await fetch(GAME);if(!q.ok)throw 0
+   const rd=q.body.getReader(),d=new TextDecoder();let n=0,h=''
+   for(;;){const{done,value}=await rd.read();if(done)break;n+=value.length;h+=d.decode(value,{stream:true});const p=Math.min(99,n/SIZE*100|0);bar.style.width=p+'%';$('s').textContent='กำลังโหลดเกม '+p+'%'}
+   h+=d.decode();if(!h.trimEnd().endsWith('</html>')&&n<SIZE*.7)throw 0
+   document.open();document.write(h);document.close()
+  }catch(e){$('s').textContent='โหลดไม่สำเร็จ เช็กอินเทอร์เน็ตแล้วลองใหม่';$('r').hidden=false}
+ }
+ $('r').onclick=go;go()
+})()
+</script></body></html>

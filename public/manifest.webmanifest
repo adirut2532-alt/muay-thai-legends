@@ -1,0 +1,36 @@
+{
+ "id": "./",
+ "name": "Muay Thai Legends",
+ "short_name": "MT Legends",
+ "description": "เกมมวยไทยสามมิติ ปั้นเด็กริมน้ำให้เป็นแชมป์ประเทศ",
+ "lang": "th",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#070913",
+ "theme_color": "#070913",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-mask.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
